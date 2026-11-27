@@ -1,0 +1,26 @@
+[package]
+name = "axnox-switch-app"
+version = "0.1.0"
+description = "AxNox Switch - run the Claude desktop app with several accounts at once"
+edition = "2021"
+
+[[bin]]
+name = "axnox-switch"
+path = "src/main.rs"
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[dependencies]
+axnox_switch = { path = ".." }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sysinfo = { version = "0.40", default-features = false, features = ["system"] }
+tauri = { version = "2.12.5", features = [] }
+tauri-plugin-dialog = "2.8.4"
+tauri-plugin-single-instance = "2.5.5"
+tauri-plugin-window-state = "2.5.0"
+
+[build-dependencies]
+tauri-build = { version = "2.7.4", features = [] }
