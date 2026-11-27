@@ -10,7 +10,7 @@ Claude 데스크톱 앱을 **여러 계정으로 동시에** 실행하는 Window
 > Anthropic의 공식 앱이 아닙니다. Claude는 Anthropic의 상표입니다.
 
 ## 설치
-[Releases](../../releases)에서 `AxNox Switch_x.y.z_x64-setup.exe`를 받아 실행합니다. 현재 사용자 계정에 설치되므로 관리자 권한이 필요 없습니다.
+[Releases](../../releases)에서 `AxNox.Switch_x.y.z_x64-setup.exe`를 받아 실행합니다. 현재 사용자 계정에 설치되므로 관리자 권한이 필요 없습니다.
 
 데이터 위치(제거해도 보존):
 - 계정 목록·아바타: `%APPDATA%\ClaudeAccountLauncher`
